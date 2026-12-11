@@ -1,0 +1,158 @@
+{
+  "count": 38,
+  "members": {
+    ".gitattributes": {
+      "bytes": 49,
+      "sha256": "48b000299ba1cc4eb8571a3d43163d6b05f43b7c53ad06056c897c1353cd92b4"
+    },
+    ".github/workflows/guardian-v3-sanitized.yml": {
+      "bytes": 737,
+      "sha256": "512ac259ee6730d0e25f704f4cd466d20305efc425248134fbb5eaf20cc79cd2"
+    },
+    ".gitignore": {
+      "bytes": 33,
+      "sha256": "78ff7fd40cbcaf24a0101d286f36d50d2b1ed9082d09924473d8c1d80e5d9f24"
+    },
+    "LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "README.md": {
+      "bytes": 2394,
+      "sha256": "5e0bddd3242684801c6b28068af0f460d2352a1fa923be99c064e184b4879139"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 2034,
+      "sha256": "5a417f8b30146d121a9b0adb09817b92c5a4a24dd9a501a20b15151717d8b711"
+    },
+    "V03_SOURCE_MANIFEST.json": {
+      "bytes": 6883,
+      "sha256": "1a78f58099a29744b5f54b28233ce4913d6d759d28a5d91f00caee29698127c1"
+    },
+    "docs/ARCHITECTURE.md": {
+      "bytes": 488,
+      "sha256": "956b736212d46c837d4ab00be9d1ae518d76c18b41c0f9a135ab25a02383cc42"
+    },
+    "docs/RESONANCE_CORE.md": {
+      "bytes": 7548,
+      "sha256": "cc2ba7b05e5768f90000e17237c8ea24bec1d83143906c185edb7aa302feb94c"
+    },
+    "docs/SECURITY_BOUNDARIES.md": {
+      "bytes": 649,
+      "sha256": "e4df75c35ca3a19bfb09afb7fb76071bbe2c04769e991633236ceb3a01b1a88d"
+    },
+    "docs/guardian-v3/ARCHITECTURE.md": {
+      "bytes": 1466,
+      "sha256": "a70f80f50e6f37ba6df275a4af4dad3d419f4b5d5a4720d5b474b9489c23365d"
+    },
+    "docs/guardian-v3/GUARANTEES.json": {
+      "bytes": 974,
+      "sha256": "be50f4ba5d25b1772332ef2ac6d347a1ecb417fe28bcc309d2fb106e4a4c2890"
+    },
+    "docs/guardian-v3/LIMITATIONS.md": {
+      "bytes": 1001,
+      "sha256": "277d03b3b41f306f500f4772b39f5ba5c9930cc1e8acf4a6f3ab94793d6ac8de"
+    },
+    "docs/guardian-v3/RECOVERY.md": {
+      "bytes": 1512,
+      "sha256": "fdf346579dfca4501a0b98cd8e99a8f4998d911576445b23f35168d1bfda685b"
+    },
+    "docs/guardian-v3/STANDARDS.md": {
+      "bytes": 1217,
+      "sha256": "ca50a8296c03c39ec6bb053e1e4ddf27d61617abf8da7d29a3881acfbe815b3a"
+    },
+    "docs/guardian-v3/THREAT_MODEL.md": {
+      "bytes": 1138,
+      "sha256": "93db7d2506da752560903c51554cc6cfaa730fbecc51a129cce71d62ab4fa8f6"
+    },
+    "docs/guardian-v3/VERIFY.md": {
+      "bytes": 1784,
+      "sha256": "f377d3864792b9cc5826d2f20b26d7a6e25f021bb8e34af2158507c44787b095"
+    },
+    "guardian/__init__.py": {
+      "bytes": 72,
+      "sha256": "b026295b2cdb2e49afbff47b981eab4b3b758a2b9167b2fc3f1a5228ab923c58"
+    },
+    "guardian/adapters.py": {
+      "bytes": 1169,
+      "sha256": "f1155262624fa651ba08c350f4643ca9df5878d465a6ac09c87a2cc382562208"
+    },
+    "guardian/broker.py": {
+      "bytes": 6326,
+      "sha256": "4340f824f11bbe6cbb588bcb93f3bd112f262e2139c15213c0abc4fa5702c0ef"
+    },
+    "guardian/dispatch.py": {
+      "bytes": 2206,
+      "sha256": "f5be4859d0a5f73e51747c91c9d4932c14454c8a04191486f8c5cea66de71b3d"
+    },
+    "guardian/evidence.py": {
+      "bytes": 300,
+      "sha256": "6f97f38bffb178d9b5857935e212be8178967aaa3bf13bd20ac085eedb0a82fd"
+    },
+    "guardian/gateway.py": {
+      "bytes": 355,
+      "sha256": "8972baeee3b705cbcdd6689c9e9e4472dbe54c266bb547c787ee2bfcd23ed28a"
+    },
+    "guardian/hardened.py": {
+      "bytes": 8493,
+      "sha256": "10a94dee96954eb26d940342d9e0e3cdc7ff69917676897a21b63f35e651bb95"
+    },
+    "guardian/integration_v3.py": {
+      "bytes": 53346,
+      "sha256": "b774942c1564b3986dfc667ed47979b2a903c7c1cbb6e2b46f024b9605bb41cf"
+    },
+    "guardian/ipc.py": {
+      "bytes": 8529,
+      "sha256": "8d3cdc4ef4cfcf54ef5c1615447c34c51f7b56b19da6a090bbf12ef2046d66b9"
+    },
+    "guardian/ipc_v03.py": {
+      "bytes": 5417,
+      "sha256": "982cc550859a853f22742608c8d3bd23423ac5e9e1890d4d14bbf7c832516580"
+    },
+    "guardian/policy.py": {
+      "bytes": 3005,
+      "sha256": "7c26fe4d430209c247496727253c45892a1f25f8f2c392aadd089f3d15244f52"
+    },
+    "guardian/protocol.py": {
+      "bytes": 584,
+      "sha256": "9d1c969af99ee3d842c86d0e3f0db035766c8ab9a4053057a054ebe688852f99"
+    },
+    "guardian/recovery.py": {
+      "bytes": 2608,
+      "sha256": "473a0b58079e88513527521119b149571010955a75a4211dac3a222c5619aaf6"
+    },
+    "guardian/verifier.py": {
+      "bytes": 3915,
+      "sha256": "69376b7fbb7882e4a5734ee4fd80a8d66f5984b30834d31a007c66c2fa3f716f"
+    },
+    "guardian/verify_v02.py": {
+      "bytes": 3075,
+      "sha256": "991a2455eae254f81fbbead1c420db540ac36dd44e36d65473751410dcf505b5"
+    },
+    "guardian/windows.py": {
+      "bytes": 8926,
+      "sha256": "209cfff7da85b21bbff483edf0797986416b7f6e971de37a1ae43952f826fb46"
+    },
+    "tests/test_guardian_v3_integration.py": {
+      "bytes": 2896,
+      "sha256": "263b65692a420384d9b4326475e0a407e339c2bea1398bf2d0a4ed8cce22543c"
+    },
+    "tests/test_guardian_v3_recovery.py": {
+      "bytes": 10796,
+      "sha256": "8b44efc8d50bd927b30b0393a4980dcf7ac0e2cfde439269bfc3e147268fb029"
+    },
+    "tools/publication_manifest.py": {
+      "bytes": 2239,
+      "sha256": "627bd375d2c6074016736e70916ad1e43e9d9520cc06a7c5291428d88214fccc"
+    },
+    "tools/v03_receipt_oracle.py": {
+      "bytes": 7128,
+      "sha256": "91e07dca09cd1baf1a51a1a0fc4ab72a44bbc8847882192e5dc0b75a946acf1e"
+    },
+    "tools/v03_source_manifest.py": {
+      "bytes": 4948,
+      "sha256": "7452b86bda1be7de8c9b9f13d378a8aa6064e9ff98c2d94a7f9b9cef77bcb53a"
+    }
+  },
+  "schema": "guardian.v3.sanitized-publication-manifest.v1"
+}

@@ -1,0 +1,21 @@
+{
+  "baseline": "03f6ffc6f4b983cfcc39f401f47165021e67e673",
+  "candidate": "8fbd6139aac27983861398b3ea74919d96a413b0",
+  "source_reference": "162cd4552d13f3a3d467a8818195a98a85f30769",
+  "scope": "Sanitized Guardian V3 publication research preview",
+  "phase_b": "BLOCKED_MISSING_INDEPENDENT_DOMAIN",
+  "production": "HOLD",
+  "claims": {
+    "configured_v03_admission": "VERIFIED_SCOPED",
+    "grant_single_use_with_retained_registry": "VERIFIED_SCOPED",
+    "portable_sqlite_effect_idempotency": "VERIFIED_SCOPED",
+    "windows_file_effect_atomicity": "PARTIAL",
+    "local_receipt_signature_and_selected_lineage_relations": "VERIFIED_SCOPED",
+    "all_required_receipt_relations_independently_verified": "PARTIAL",
+    "authenticated_end_to_end_recovery": "PARTIAL",
+    "independent_latest_head": "BLOCKED",
+    "coordinated_rollback_of_all_local_state": "REFUTED",
+    "tpm_hardware_freshness": "NOT_ESTABLISHED",
+    "exactly_once_completion": "NOT_ESTABLISHED"
+  }
+}
