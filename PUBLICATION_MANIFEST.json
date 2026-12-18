@@ -1,13 +1,13 @@
 {
-  "count": 38,
+  "count": 49,
   "members": {
     ".gitattributes": {
       "bytes": 49,
       "sha256": "48b000299ba1cc4eb8571a3d43163d6b05f43b7c53ad06056c897c1353cd92b4"
     },
     ".github/workflows/guardian-v3-sanitized.yml": {
-      "bytes": 737,
-      "sha256": "512ac259ee6730d0e25f704f4cd466d20305efc425248134fbb5eaf20cc79cd2"
+      "bytes": 1002,
+      "sha256": "b6263334a292ebccae4e91ee3c3941794bb1f851b20c49a3c6d5405645f26eb3"
     },
     ".gitignore": {
       "bytes": 33,
@@ -18,12 +18,12 @@
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "README.md": {
-      "bytes": 2394,
-      "sha256": "5e0bddd3242684801c6b28068af0f460d2352a1fa923be99c064e184b4879139"
+      "bytes": 2955,
+      "sha256": "dab51e36ead756931f9d1df833f9e12865a67eb906aeee52cd446d031a5d330b"
     },
     "THIRD_PARTY_NOTICES.md": {
-      "bytes": 2034,
-      "sha256": "5a417f8b30146d121a9b0adb09817b92c5a4a24dd9a501a20b15151717d8b711"
+      "bytes": 1066,
+      "sha256": "08cbfdb58f4ab603c469e76d22b8740c455241e02143145de66624e4a8dd5362"
     },
     "V03_SOURCE_MANIFEST.json": {
       "bytes": 6883,
@@ -66,8 +66,8 @@
       "sha256": "93db7d2506da752560903c51554cc6cfaa730fbecc51a129cce71d62ab4fa8f6"
     },
     "docs/guardian-v3/VERIFY.md": {
-      "bytes": 1784,
-      "sha256": "f377d3864792b9cc5826d2f20b26d7a6e25f021bb8e34af2158507c44787b095"
+      "bytes": 2463,
+      "sha256": "1b1d825ea8d617d3e16d0e8418e2cdae1c621a7e1a7348eb11a52f5dad83c952"
     },
     "guardian/__init__.py": {
       "bytes": 72,
@@ -89,6 +89,14 @@
       "bytes": 300,
       "sha256": "6f97f38bffb178d9b5857935e212be8178967aaa3bf13bd20ac085eedb0a82fd"
     },
+    "guardian/external_checkpoint_adapter.py": {
+      "bytes": 8634,
+      "sha256": "c8fbebb9258c544756701e00d44d0eb95aff3cfdfbb37baab896f3be40201dc0"
+    },
+    "guardian/external_witness_candidate.py": {
+      "bytes": 7308,
+      "sha256": "e7d7d06359fd12e3f9a796ff586ee4e644296dd9059f455d3bb96564a0e6b9b9"
+    },
     "guardian/gateway.py": {
       "bytes": 355,
       "sha256": "8972baeee3b705cbcdd6689c9e9e4472dbe54c266bb547c787ee2bfcd23ed28a"
@@ -109,17 +117,37 @@
       "bytes": 5417,
       "sha256": "982cc550859a853f22742608c8d3bd23423ac5e9e1890d4d14bbf7c832516580"
     },
+    "guardian/native_checkpoint_recovery.py": {
+      "bytes": 2944,
+      "sha256": "847a26daa0d1761e3f4da82428db1882b81aa984cb3da9e1e98f2b3b30e9b795"
+    },
+    "guardian/native_evidence_binding.py": {
+      "bytes": 4167,
+      "sha256": "c2e9eb2ce66367f9b464aadecc2c3d971df87da20666b7eb78dd6ba7fff48d78"
+    },
     "guardian/policy.py": {
       "bytes": 3005,
       "sha256": "7c26fe4d430209c247496727253c45892a1f25f8f2c392aadd089f3d15244f52"
+    },
+    "guardian/process_effect.py": {
+      "bytes": 3978,
+      "sha256": "e93f3eba4a3a85bc0c7b7070163d28aa6b70982d37256e94d3d5281240df2628"
     },
     "guardian/protocol.py": {
       "bytes": 584,
       "sha256": "9d1c969af99ee3d842c86d0e3f0db035766c8ab9a4053057a054ebe688852f99"
     },
+    "guardian/receiptos_witness_v2.py": {
+      "bytes": 16360,
+      "sha256": "d7b9b072cc184f4d1459fbb5c46046a6b712b2ff26329f370c1edbbff73c303f"
+    },
     "guardian/recovery.py": {
       "bytes": 2608,
       "sha256": "473a0b58079e88513527521119b149571010955a75a4211dac3a222c5619aaf6"
+    },
+    "guardian/resonance_adapter.py": {
+      "bytes": 3380,
+      "sha256": "b75e4c0042c0db8af34aa455929734ed4efc8876332ac9f73ee184225bf30bfa"
     },
     "guardian/verifier.py": {
       "bytes": 3915,
@@ -133,6 +161,18 @@
       "bytes": 8926,
       "sha256": "209cfff7da85b21bbff483edf0797986416b7f6e971de37a1ae43952f826fb46"
     },
+    "guardian/worker_process.py": {
+      "bytes": 2350,
+      "sha256": "ec8ac5f97bfc5afbd61fd164249ebf74d34e05168fd69ad8fbc2839c0b8b57ba"
+    },
+    "tests/test_guardian_v31_controls.py": {
+      "bytes": 6083,
+      "sha256": "1e91c2bf0394b4abb3b7668310b09c6f9c248b3d6a5376888cf77bb846976db0"
+    },
+    "tests/test_guardian_v31_join.py": {
+      "bytes": 9830,
+      "sha256": "c25950b263fe48bb84e2f35d04aa0f7d60c140aadecfcc891e6909458edf98c1"
+    },
     "tests/test_guardian_v3_integration.py": {
       "bytes": 2896,
       "sha256": "263b65692a420384d9b4326475e0a407e339c2bea1398bf2d0a4ed8cce22543c"
@@ -141,9 +181,13 @@
       "bytes": 10796,
       "sha256": "8b44efc8d50bd927b30b0393a4980dcf7ac0e2cfde439269bfc3e147268fb029"
     },
+    "tools/independent_receiptos_witness_oracle.py": {
+      "bytes": 7385,
+      "sha256": "75a4e03f8c1d4324afb96a3639dbd2be0466a3eb90cbf169d53559d73504edd0"
+    },
     "tools/publication_manifest.py": {
-      "bytes": 2239,
-      "sha256": "627bd375d2c6074016736e70916ad1e43e9d9520cc06a7c5291428d88214fccc"
+      "bytes": 1894,
+      "sha256": "37c1040cc9714e73cf51eece35730dfecafcccf90cebcab81e039d534a00a66a"
     },
     "tools/v03_receipt_oracle.py": {
       "bytes": 7128,
@@ -154,5 +198,5 @@
       "sha256": "7452b86bda1be7de8c9b9f13d378a8aa6064e9ff98c2d94a7f9b9cef77bcb53a"
     }
   },
-  "schema": "guardian.v3.sanitized-publication-manifest.v1"
+  "schema": "guardian.v3.1.public-source.v1"
 }

@@ -1,63 +1,50 @@
-"""Manifest verifier for the sanitized public tree only.
-
-This helper uses Git's tracked file list and standard-library SHA-256. It does
-not import Guardian, inspect private workspaces or reproduce the historical
-43-member research closure.
-"""
-from __future__ import annotations
-
+"""Exact source inventory for clean Git checkouts and standalone releases."""
 import argparse
 import hashlib
 import json
-import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / "PUBLICATION_MANIFEST.json"
-SCHEMA = "guardian.v3.sanitized-publication-manifest.v1"
+NAME = "PUBLICATION_MANIFEST.json"
+SCHEMA = "guardian.v3.1.public-source.v1"
 
 
-def tracked_files() -> list[str]:
-    raw = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT)
-    names = [item.decode("utf-8") for item in raw.split(b"\0") if item]
-    return sorted(name for name in names if name != "PUBLICATION_MANIFEST.json")
-
-
-def build() -> dict:
+def inventory(root):
     members = {}
-    for name in tracked_files():
-        path = ROOT / name
-        data = path.read_bytes()
-        members[name] = {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
-    return {"schema": SCHEMA, "count": len(members), "members": members}
+    stack = [root]
+    while stack:
+        directory = stack.pop()
+        for path in directory.iterdir():
+            if directory == root and path.name == ".git":
+                continue
+            name = path.relative_to(root).as_posix()
+            if path.is_symlink() or path.is_junction():
+                raise ValueError("REDIRECTED_PATH:" + name)
+            if path.is_dir():
+                stack.append(path)
+                continue
+            if not path.is_file():
+                raise ValueError("UNEXPECTED_TYPE:" + name)
+            if (name not in {"LICENSE", ".gitignore", ".gitattributes"}
+                    and path.suffix not in {".py", ".md", ".json", ".yml"}):
+                raise ValueError("UNEXPECTED_FILE:" + name)
+            if name != NAME:
+                data = path.read_bytes()
+                members[name] = {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+    record = {"schema": SCHEMA, "count": len(members), "members": members}
+    return (json.dumps(record, sort_keys=True, indent=2) + "\n").encode()
 
 
-def verify() -> dict:
-    record = json.loads(MANIFEST.read_text(encoding="utf-8"))
-    if record.get("schema") != SCHEMA:
-        raise ValueError("SCHEMA")
-    actual = build()
-    if record.get("count") != actual["count"] or set(record.get("members", {})) != set(actual["members"]):
-        raise ValueError("MEMBER_COVERAGE")
-    for name, expected in record["members"].items():
-        if expected != actual["members"][name]:
-            raise ValueError(f"SOURCE_DIGEST:{name}")
-    return {"schema": SCHEMA, "count": actual["count"], "status": "VERIFIED"}
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--write", action="store_true")
-    parser.add_argument("--verify", action="store_true")
-    args = parser.parse_args()
-    if args.write:
-        MANIFEST.write_text(json.dumps(build(), indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
-        print(json.dumps({"count": build()["count"], "status": "WRITTEN"}, sort_keys=True))
-    elif args.verify:
-        print(json.dumps(verify(), sort_keys=True))
-    else:
-        parser.error("choose --write or --verify")
+def verify(root=ROOT):
+    expected = inventory(root)
+    if (root / NAME).read_bytes() != expected:
+        raise ValueError("PUBLICATION_MANIFEST_MISMATCH")
+    return {"status": "VERIFIED", "count": json.loads(expected)["count"],
+            "manifest_sha256": hashlib.sha256(expected).hexdigest()}
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--verify", action="store_true", required=True)
+    parser.parse_args()
+    print(json.dumps(verify(), sort_keys=True))
