@@ -27,6 +27,28 @@ jobs:
           python-version: '3.12.10'
       - run: python -m pip install PyNaCl==1.6.2 cffi==2.0.0 pycparser==3.0
       - run: python -B tools/publication_manifest.py --verify
-      - run: python -B -m unittest discover -s tests -p 'test_guardian_v3*.py' -v
-      - run: python -B -O -m unittest discover -s tests -p 'test_guardian_v3*.py' -v
+      - name: Select a PQ-capable OpenSSL CLI on Linux
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cli="$CONDA/bin/openssl"
+          if ! "$cli" list -signature-algorithms | grep -Fi 'SLH-DSA-SHA2-128s'; then
+            "$CONDA/bin/conda" create -y --override-channels -c conda-forge -p "$RUNNER_TEMP/pq-ssl" 'openssl=3.5.*'
+            cli="$RUNNER_TEMP/pq-ssl/bin/openssl"
+          fi
+          mkdir -p "$RUNNER_TEMP/pq-cli"
+          ln -s "$cli" "$RUNNER_TEMP/pq-cli/openssl"
+          echo "$RUNNER_TEMP/pq-cli" >> "$GITHUB_PATH"
+      - name: Check both signature profiles
+        shell: bash
+        run: |
+          set -euo pipefail
+          openssl version
+          openssl list -signature-algorithms | grep -Fi 'ML-DSA-65'
+          openssl list -signature-algorithms | grep -Fi 'SLH-DSA-SHA2-128s'
+      - name: Core, PQ authorization and recovery
+        run: python -B tools/run_v31_suite.py
+      - name: Core, PQ authorization and recovery with optimization
+        run: python -B -O tools/run_v31_suite.py
       - run: python -B tools/publication_manifest.py --verify

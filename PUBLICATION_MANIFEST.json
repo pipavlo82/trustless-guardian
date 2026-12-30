@@ -1,13 +1,13 @@
 {
-  "count": 62,
+  "count": 63,
   "members": {
     ".gitattributes": {
       "bytes": 49,
       "sha256": "48b000299ba1cc4eb8571a3d43163d6b05f43b7c53ad06056c897c1353cd92b4"
     },
     ".github/workflows/guardian-v3-sanitized.yml": {
-      "bytes": 1002,
-      "sha256": "b6263334a292ebccae4e91ee3c3941794bb1f851b20c49a3c6d5405645f26eb3"
+      "bytes": 1926,
+      "sha256": "8482248150663de29e924c37d8b84428a72527592ce805fbb9d412a49bdc3026"
     },
     ".gitignore": {
       "bytes": 33,
@@ -240,6 +240,10 @@
     "tools/publication_manifest.py": {
       "bytes": 1894,
       "sha256": "37c1040cc9714e73cf51eece35730dfecafcccf90cebcab81e039d534a00a66a"
+    },
+    "tools/run_v31_suite.py": {
+      "bytes": 1092,
+      "sha256": "66f2dad0e01fc36c71411a5c6aeaffafbb741325151eaf3db98bb3b2faff4bab"
     },
     "tools/v03_receipt_oracle.py": {
       "bytes": 7128,
