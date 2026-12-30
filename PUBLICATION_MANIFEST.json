@@ -1,5 +1,5 @@
 {
-  "count": 49,
+  "count": 60,
   "members": {
     ".gitattributes": {
       "bytes": 49,
@@ -164,6 +164,50 @@
     "guardian/worker_process.py": {
       "bytes": 2350,
       "sha256": "ec8ac5f97bfc5afbd61fd164249ebf74d34e05168fd69ad8fbc2839c0b8b57ba"
+    },
+    "research/pq31/README.md": {
+      "bytes": 6008,
+      "sha256": "310cd5fe0b90537a8d804f27740d91d0900ecb92477953cf7b626621eb08228f"
+    },
+    "research/pq31/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "research/pq31/crypto.py": {
+      "bytes": 2151,
+      "sha256": "ac62e9b1945b775b1c0813ab72d305e36b1f2ab0c926942b27493f17f9eabbcb"
+    },
+    "research/pq31/custody.json": {
+      "bytes": 25693,
+      "sha256": "9260f2b7482156cbdbeacc9d3f0446bf3ff7441581c92a46b60a6082ce51462f"
+    },
+    "research/pq31/custody.py": {
+      "bytes": 1517,
+      "sha256": "719d75b39c84584ac6a47380c7f406c215eb718b8397a2936c2eb40a23e36d74"
+    },
+    "research/pq31/demo.py": {
+      "bytes": 6657,
+      "sha256": "a55da3b4c07b800bd056811d3860477e7fdf1ccf4b7936c58414d57e03fbb893"
+    },
+    "research/pq31/gate.py": {
+      "bytes": 8469,
+      "sha256": "c79e075686c52e64d6712bdb1e86df428e44a9c75722d474dc776aa863d0e6a6"
+    },
+    "research/pq31/mutations.py": {
+      "bytes": 2876,
+      "sha256": "8e6c96b0b185144452148501cbeba883fb817d4a7465feff91281b738e6404c1"
+    },
+    "research/pq31/policy.py": {
+      "bytes": 2287,
+      "sha256": "7322bc26eb9c2c88627443fabcb1e2495c93ac4edc2aa3373f022e1a3044775e"
+    },
+    "research/pq31/reference.py": {
+      "bytes": 982,
+      "sha256": "91c48a8e3967a72f7372928f44769909c1dee5209aa207885399cce90bfc38ab"
+    },
+    "research/pq31/test_gate.py": {
+      "bytes": 12646,
+      "sha256": "121e4e57d856057c2cf8586735fcbcb398b7a0cdaa9c91c4b4b91d4730566d01"
     },
     "tests/test_guardian_v31_controls.py": {
       "bytes": 6083,
