@@ -15,3 +15,5 @@ Production remains on HOLD.
 ## Follow-up
 
 [Phase 2](phase2.md) covers key attestation, a manual reboot and a host snapshot restore in a lab.
+
+[Phase 3A](phase3a.md) tests joint snapshot restore with a third witness and documents the missed rollback when all three stores revert together.

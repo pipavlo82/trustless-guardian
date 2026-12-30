@@ -1,0 +1,24 @@
+{
+  "controls": 14,
+  "cases": {
+    "current_snapshot": "MATCH_EVIDENCE_ONLY",
+    "host_only": "HOLD_LOCAL_SPLIT",
+    "phone_model_only": "HOLD_LOCAL_SPLIT",
+    "both_restored": "HOLD_BEHIND",
+    "no_third_response": "HOLD_UNAVAILABLE",
+    "old_response_new_challenge": "HOLD_NONCE",
+    "both_same_wrong_digest": "HOLD_CONFLICT",
+    "different_epoch": "HOLD_CONTEXT",
+    "wrong_witness_key": "HOLD_SIGNATURE",
+    "wrong_actor": "HOLD_CONTEXT",
+    "modified_reply": "HOLD_SIGNATURE",
+    "only_third_restored": "HOLD_WITNESS_BEHIND",
+    "all_restored_no_floor": "MATCH_EVIDENCE_ONLY",
+    "all_restored_assumed_floor": "HOLD_FLOOR"
+  },
+  "execution_authorized": false,
+  "production": "HOLD",
+  "joint_restore_with_intact_witness": "DETECTED_IN_MODEL",
+  "triple_restore_without_floor": "NOT_DETECTED",
+  "independent_administration": "NOT_ESTABLISHED"
+}

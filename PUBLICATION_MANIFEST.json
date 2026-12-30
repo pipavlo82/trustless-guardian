@@ -1,5 +1,5 @@
 {
-  "count": 67,
+  "count": 69,
   "members": {
     ".gitattributes": {
       "bytes": 49,
@@ -218,8 +218,8 @@
       "sha256": "4c393a87da735fa4c934b86074340347452c6a5b243c8bb642a7a25eed58251b"
     },
     "research/pq31/witness/README.md": {
-      "bytes": 1814,
-      "sha256": "810c488cfb774ae35886d1767f8cf89eacb8f0b9c5fde86709e3ffab1b6492a4"
+      "bytes": 1961,
+      "sha256": "fda20767d1e9d79f2c7ed1162eb96d1c38cdafa0b8610e2064e20242c22a99a5"
     },
     "research/pq31/witness/phase1.json": {
       "bytes": 1395,
@@ -232,6 +232,14 @@
     "research/pq31/witness/phase2.md": {
       "bytes": 2496,
       "sha256": "3422ef7c7acbf786761eb79c1ff8722b32f1f45333f0965086728910ceb466d7"
+    },
+    "research/pq31/witness/phase3a.json": {
+      "bytes": 867,
+      "sha256": "8f222d6c2a047f50f1b6ca10044146f917e4316b7e78e2624963691492c976f7"
+    },
+    "research/pq31/witness/phase3a.md": {
+      "bytes": 2941,
+      "sha256": "2437c0d27dfc37c22a660275e99576c39234c6ea9e78a4b6b9c1e2430c073284"
     },
     "tests/test_guardian_v31_controls.py": {
       "bytes": 6083,
