@@ -7,6 +7,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "PUBLICATION_MANIFEST.json"
 SCHEMA = "guardian.v3.1.public-source.v1"
+PILOT_ARCHIVE = (
+    "research/pq31/witness/independent-pilot/"
+    "Guardian_Witness_Independent_Pilot_EN.zip"
+)
+PILOT_SHA256 = "b1a4702355de64af3facc429309087e2db270b5d252eeb6354eda6389d67977e"
 
 
 def inventory(root):
@@ -25,12 +30,15 @@ def inventory(root):
                 continue
             if not path.is_file():
                 raise ValueError("UNEXPECTED_TYPE:" + name)
-            if (name not in {"LICENSE", ".gitignore", ".gitattributes"}
+            if (name not in {"LICENSE", ".gitignore", ".gitattributes", PILOT_ARCHIVE}
                     and path.suffix not in {".py", ".md", ".json", ".yml"}):
                 raise ValueError("UNEXPECTED_FILE:" + name)
             if name != NAME:
                 data = path.read_bytes()
-                members[name] = {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+                digest = hashlib.sha256(data).hexdigest()
+                if name == PILOT_ARCHIVE and digest != PILOT_SHA256:
+                    raise ValueError("PILOT_ARCHIVE_MISMATCH")
+                members[name] = {"bytes": len(data), "sha256": digest}
     record = {"schema": SCHEMA, "count": len(members), "members": members}
     return (json.dumps(record, sort_keys=True, indent=2) + "\n").encode()
 

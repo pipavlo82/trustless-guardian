@@ -1,5 +1,5 @@
 {
-  "count": 71,
+  "count": 76,
   "members": {
     ".gitattributes": {
       "bytes": 49,
@@ -218,8 +218,28 @@
       "sha256": "4c393a87da735fa4c934b86074340347452c6a5b243c8bb642a7a25eed58251b"
     },
     "research/pq31/witness/README.md": {
-      "bytes": 2109,
-      "sha256": "e4b63a152b6300f46168278026b7449a8fd13971b5f2bd03ef8e4df326a7aa34"
+      "bytes": 2265,
+      "sha256": "46cf873c01e185312d0da4d113d9ed82f187c6ac44d24dd3d8ecba2d4b24fd98"
+    },
+    "research/pq31/witness/independent-pilot/Guardian_Witness_Independent_Pilot_EN.zip": {
+      "bytes": 5933,
+      "sha256": "b1a4702355de64af3facc429309087e2db270b5d252eeb6354eda6389d67977e"
+    },
+    "research/pq31/witness/independent-pilot/README.md": {
+      "bytes": 1387,
+      "sha256": "a5127878955feca863227cc5081e16e1aa525337a00210dfb1fa70847f14562f"
+    },
+    "research/pq31/witness/independent-pilot/source/EVIDENCE.md": {
+      "bytes": 1263,
+      "sha256": "ab838bb105c0185c4689caf0eff72d11fdf2c4bbbac04dbcd09c82dac09e03ac"
+    },
+    "research/pq31/witness/independent-pilot/source/README.md": {
+      "bytes": 4313,
+      "sha256": "8377104c72d5eb3cc654540ab520140139a9a764b5f77f25fa8dfcebc17c886c"
+    },
+    "research/pq31/witness/independent-pilot/source/pilot.py": {
+      "bytes": 6125,
+      "sha256": "5f343020264262418ae50e52fb15012ac1853360fa8c9d1c1aad09aa3e729598"
     },
     "research/pq31/witness/phase1.json": {
       "bytes": 1395,
@@ -270,8 +290,8 @@
       "sha256": "75a4e03f8c1d4324afb96a3639dbd2be0466a3eb90cbf169d53559d73504edd0"
     },
     "tools/publication_manifest.py": {
-      "bytes": 1894,
-      "sha256": "37c1040cc9714e73cf51eece35730dfecafcccf90cebcab81e039d534a00a66a"
+      "bytes": 2270,
+      "sha256": "ca3c006d5afb43c5ae3644c9f26552ba3f6f22af05b3ea84e5175860dff693f4"
     },
     "tools/run_v31_suite.py": {
       "bytes": 1092,

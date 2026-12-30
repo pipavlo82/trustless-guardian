@@ -19,3 +19,5 @@ Production remains on HOLD.
 [Phase 3A](phase3a.md) tests joint snapshot restore with a third witness and documents the missed rollback when all three stores revert together.
 
 [Phase 3B lab](phase3b.md) checks a signed reference against the Phase 3A fixture and documents the remaining need for independent administration.
+
+[Independent operator pilot](independent-pilot/README.md) provides the two-person offline kit, reviewable source and evidence form for the next rehearsal.
