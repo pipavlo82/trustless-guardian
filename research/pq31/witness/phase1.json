@@ -1,0 +1,64 @@
+{
+  "profile": "guardian.witness.observations.v1",
+  "hardware": "Pixel 7",
+  "platform": "Android 16",
+  "date": "2026-12-29",
+  "transport": "USB ADB",
+  "scope": "SYNTHETIC_EVIDENCE_ONLY",
+  "observations": [
+    {
+      "operation": "init",
+      "decision": "INITIALIZED",
+      "sequence": 0
+    },
+    {
+      "operation": "append",
+      "decision": "OUT_OF_ORDER",
+      "sequence": 0
+    },
+    {
+      "operation": "append",
+      "decision": "APPENDED",
+      "sequence": 1
+    },
+    {
+      "operation": "append",
+      "decision": "REPLAY",
+      "sequence": 1
+    },
+    {
+      "operation": "read",
+      "decision": "READ",
+      "sequence": 1
+    },
+    {
+      "operation": "append",
+      "decision": "APPENDED",
+      "sequence": 2
+    },
+    {
+      "operation": "append",
+      "decision": "STALE",
+      "sequence": 2
+    },
+    {
+      "operation": "read",
+      "decision": "READ",
+      "sequence": 2
+    },
+    {
+      "operation": "read",
+      "decision": "READ",
+      "sequence": 2
+    }
+  ],
+  "signature_profile": "P-256 / SHA-256",
+  "signed_observations_verified": 9,
+  "changed_messages_rejected_offline": 9,
+  "execution_authority": "NONE",
+  "key_security_level": "STRONGBOX_LOCAL_REPORT",
+  "remote_attestation": "NOT_ESTABLISHED",
+  "coordinated_rollback": "NOT_ESTABLISHED",
+  "administrative_independence": "NOT_ESTABLISHED",
+  "production": "HOLD"
+}

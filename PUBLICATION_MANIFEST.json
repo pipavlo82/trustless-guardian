@@ -1,5 +1,5 @@
 {
-  "count": 63,
+  "count": 65,
   "members": {
     ".gitattributes": {
       "bytes": 49,
@@ -216,6 +216,14 @@
     "research/pq31/test_recovery.py": {
       "bytes": 8494,
       "sha256": "4c393a87da735fa4c934b86074340347452c6a5b243c8bb642a7a25eed58251b"
+    },
+    "research/pq31/witness/README.md": {
+      "bytes": 1700,
+      "sha256": "cbb1635689c9cda3bf371f35131c2922bbe42669dfc4415aa33922af39d4d6e8"
+    },
+    "research/pq31/witness/phase1.json": {
+      "bytes": 1395,
+      "sha256": "b138968ccd873a0e4e60500da5836826033dc18c83e39d85d8b0bac233435399"
     },
     "tests/test_guardian_v31_controls.py": {
       "bytes": 6083,
