@@ -14,6 +14,14 @@ PILOT_ARCHIVE = (
 PILOT_SHA256 = "b1a4702355de64af3facc429309087e2db270b5d252eeb6354eda6389d67977e"
 
 
+PHASE4_ARCHIVE = "research/pq31/witness/phase4/Guardian_Witness_Phase4_EN.zip"
+PHASE4_SHA256 = "e0ca9c046d03820e0404bc536579aebb91afc2e45c91caef104fd4fa45b538c6"
+PHASE4_AUX = {
+    "research/pq31/witness/phase4/source/LOCAL.txt",
+    "research/pq31/witness/phase4/source/SHA256SUMS",
+}
+
+
 def inventory(root):
     members = {}
     stack = [root]
@@ -31,6 +39,7 @@ def inventory(root):
             if not path.is_file():
                 raise ValueError("UNEXPECTED_TYPE:" + name)
             if (name not in {"LICENSE", ".gitignore", ".gitattributes", PILOT_ARCHIVE}
+                    and name != PHASE4_ARCHIVE and name not in PHASE4_AUX
                     and path.suffix not in {".py", ".md", ".json", ".yml"}):
                 raise ValueError("UNEXPECTED_FILE:" + name)
             if name != NAME:
@@ -38,6 +47,8 @@ def inventory(root):
                 digest = hashlib.sha256(data).hexdigest()
                 if name == PILOT_ARCHIVE and digest != PILOT_SHA256:
                     raise ValueError("PILOT_ARCHIVE_MISMATCH")
+                if name == PHASE4_ARCHIVE and digest != PHASE4_SHA256:
+                    raise ValueError("PHASE4_ARCHIVE_MISMATCH")
                 members[name] = {"bytes": len(data), "sha256": digest}
     record = {"schema": SCHEMA, "count": len(members), "members": members}
     return (json.dumps(record, sort_keys=True, indent=2) + "\n").encode()

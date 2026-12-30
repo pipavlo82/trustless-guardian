@@ -21,3 +21,7 @@ Production remains on HOLD.
 [Phase 3B lab](phase3b.md) checks a signed reference against the Phase 3A fixture and documents the remaining need for independent administration.
 
 [Independent operator pilot](independent-pilot/README.md) provides the two-person offline kit, reviewable source and evidence form for the next rehearsal.
+
+[Two-operator rehearsal result](independent-pilot/result-20261230.md) records the verified exchange and limits of the simulated rollback check.
+
+[Phase 4](phase4/README.md) contains the file-restore kit, local control results and instructions for a separate two-machine trial.

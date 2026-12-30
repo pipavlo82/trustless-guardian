@@ -1,0 +1,22 @@
+Local Linux rehearsal only. Python 3.12.16, cryptography 46.0.5, PTY driver pexpect 4.9.0.
+stored 1
+stored 2
+current MATCH_EVIDENCE_ONLY 1
+restored HOLD_ROLLBACK 1
+LOCAL CHECKS PASS. NO EXECUTION AUTHORITY. Production HOLD.
+8/8 signatures valid, 8/8 opposite roles rejected. Artifacts consistent.
+old replicas HOLD_ROLLBACK
+partial restore HOLD_DIVERGENCE
+conflicting digest HOLD_CONFLICT
+run REJECT
+challenge REJECT
+owner REJECT
+keeper REJECT
+authority REJECT
+n REJECT
+extra REJECT
+wrong role REJECT
+modified head REJECT
+noncanonical replica REJECT
+missing replica REJECT
+Counter sensitivity PASS. Two matching probes yield two marks. No deduplication.
