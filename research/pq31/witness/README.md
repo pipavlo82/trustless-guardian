@@ -17,3 +17,5 @@ Production remains on HOLD.
 [Phase 2](phase2.md) covers key attestation, a manual reboot and a host snapshot restore in a lab.
 
 [Phase 3A](phase3a.md) tests joint snapshot restore with a third witness and documents the missed rollback when all three stores revert together.
+
+[Phase 3B lab](phase3b.md) checks a signed reference against the Phase 3A fixture and documents the remaining need for independent administration.

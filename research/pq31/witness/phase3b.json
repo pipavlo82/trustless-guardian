@@ -1,0 +1,32 @@
+{
+  "cases": {
+    "recorded_current": "MATCH_EVIDENCE_ONLY",
+    "recorded_restore": "HOLD_ROLLBACK",
+    "partial_restore": "HOLD_SPLIT",
+    "equal_height_conflict": "HOLD_CONFLICT",
+    "unconfirmed_later_record": "HOLD_REFERENCE_BEHIND",
+    "missing_replica": "HOLD_MISSING_STATE",
+    "invalid_sequence_type": "HOLD_MISSING_STATE",
+    "different_epoch": "HOLD_CONTEXT",
+    "different_actor": "HOLD_CONTEXT",
+    "different_witness": "HOLD_CONTEXT",
+    "former_keeper_after_repin": "HOLD_SIGNATURE",
+    "replacement_keeper_after_repin": "MATCH_EVIDENCE_ONLY",
+    "restored_after_repin": "HOLD_ROLLBACK",
+    "absent_keeper": "HOLD_UNAVAILABLE",
+    "after_timeout": "HOLD_CONSUMED",
+    "other_challenge": "HOLD_NONCE",
+    "one_response": "MATCH_EVIDENCE_ONLY",
+    "duplicate_response": "HOLD_CONSUMED",
+    "signer_reuse": "REFUSED",
+    "changed_digest": "HOLD_SIGNATURE",
+    "role_reuse": "REFUSED",
+    "reference_also_stale": "MATCH_EVIDENCE_ONLY"
+  },
+  "total": 22,
+  "authority": "NONE",
+  "administration": "NOT_ESTABLISHED",
+  "source": "FROZEN_PHASE_3A_LAB",
+  "all_four_stale": "NOT_DETECTED_IN_MODEL",
+  "production": "HOLD"
+}
