@@ -11,3 +11,7 @@ The phone witnessed digests. The host checked the underlying synthetic receipt b
 The lab checked that the temporary key alias was absent after deletion and that the package was absent after uninstall. These are operator observations. The public summary omits identifiers, key material, challenges, raw signatures and the private transcript. It supports review of the outcomes only. Independent cryptographic replay requires the private evidence.
 
 Production remains on HOLD.
+
+## Follow-up
+
+[Phase 2](phase2.md) covers key attestation, a manual reboot and a host snapshot restore in a lab.

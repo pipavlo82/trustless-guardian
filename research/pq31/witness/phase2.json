@@ -1,0 +1,33 @@
+{
+  "phase": 2,
+  "verdict": "VERIFIED_SCOPED",
+  "production": "HOLD",
+  "execution_authorized": false,
+  "evidence": "redacted operator report",
+  "attestation_at_enrollment": {
+    "chain_length": 5,
+    "security": "STRONGBOX",
+    "boot": "VERIFIED_LOCKED",
+    "application": "MATCH"
+  },
+  "boot_count_delta": 1,
+  "new_boot_attested": false,
+  "observations": [
+    {"stage":"before", "operation":"init", "status":"INITIALIZED", "sequence":0},
+    {"stage":"before", "operation":"append", "status":"APPENDED", "sequence":1},
+    {"stage":"after", "operation":"read", "status":"READ", "sequence":1},
+    {"stage":"after", "operation":"append", "status":"REPLAY", "sequence":1},
+    {"stage":"after", "operation":"append", "status":"STALE", "sequence":1},
+    {"stage":"after", "operation":"append", "status":"APPENDED", "sequence":2},
+    {"stage":"after", "operation":"read", "status":"READ", "sequence":2}
+  ],
+  "signatures_verified": 7,
+  "changed_messages_rejected": 7,
+  "host_lab": {
+    "restored_older_snapshot": "HOLD_HOST_BEHIND",
+    "same_sequence_different_digest": "HOLD_CONFLICT",
+    "simulated_missing_response": "HOLD_UNAVAILABLE",
+    "equal_heads": "MATCH_EVIDENCE_ONLY"
+  },
+  "cleanup": {"alias_absence_checks": 2, "package_absent": true, "instrumentation_absent": true}
+}
