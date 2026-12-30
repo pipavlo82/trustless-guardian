@@ -121,6 +121,9 @@ class Gate:
         checked.append(m)
         return m
 
+    def _observation(self, material, proof, receipt):
+        return self.observer.sign(attachment(material, proof, receipt)).signature
+
     def execute(self, adapter, raw, peer, execution_id, proof):
         # Serialize state-feed updates through commit in this process only.
         with self._lock:
@@ -138,8 +141,7 @@ class Gate:
             if result["reason"] in {"PQ_BACKEND_UNAVAILABLE", "PQ_PIN_STORE_UNAVAILABLE", "PQ_STALE_TIME"}:
                 return dict(result, status="HOLD")
             if (result["status"], result["reason"]) == ("COMMITTED", "COMMITTED"):
-                data = attachment(checked[0], proof, result["receipt"])
-                result["pq_observation"] = self.observer.sign(data).signature
+                result["pq_observation"] = self._observation(checked[0], proof, result["receipt"])
             return result
 
 
